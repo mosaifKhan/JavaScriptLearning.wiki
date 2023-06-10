@@ -51,7 +51,7 @@ console.log(Number(true));  // OutPut--> 1
 console.log(parseInt("10 years"));  //OutPut--> 10
 It will count number when string is also present with number. After the space it will not count any number.
 
-=====Assignment Operator======
+# =====Assignment Operator======
 Case 1 >>
 var num1="5";
 
@@ -69,7 +69,7 @@ console.log(num1===num2)  //OutPut--> false
 Note--> Here num1 value is treated as number as well as type due to (===).
 
 ----------------------------------------------------------------------------------
-====Objects in JavaScript====
+# Objects in JavaScript
 We can put all functionality in object
 
 Example>>>
@@ -83,7 +83,7 @@ var car={
 }
 console.log(car); 
 -------------------------------------------------
-How to Declare and Invoke a Function>>
+# How to Declare and Invoke a Function>>
 
 1- Eg.>>>
 function namefunc(argument1){
